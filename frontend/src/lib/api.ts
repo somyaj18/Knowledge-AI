@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api",
+    baseURL: "https://123sj-knowledge-ai-backend.hf.space",
     headers: {
         "Content-Type": "application/json",
         "Bypass-Tunnel-Reminder": "true",
