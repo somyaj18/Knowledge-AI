@@ -2,6 +2,14 @@
 
 🚀 **Live demo:** https://knowledge-ai-ruby.vercel.app
 
+## Demo
+
+
+
+https://github.com/user-attachments/assets/80c1f2d2-9d29-40fe-921b-4d1a9e61fe6d
+
+
+
 Built by [Somya Jain](https://github.com/somyaj18), AI/ML Engineer.
 
 A full-stack AI-powered document chat application using RAG (Retrieval-Augmented Generation). Upload documents (PDF, DOCX, TXT) and ask questions — the AI finds answers from your uploaded content.
